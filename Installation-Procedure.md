@@ -1,5 +1,5 @@
 # OpenCV
-In this section, you will see how to install [OpenCV](https://github.com/HAN-AR/INTRALOG-ar_drone/wiki/Useful-Information#opencv---open-source-computer-vision) in Ubuntu for C++
+In this section, you will see how to install [OpenCV](https://github.com/vinay-kowshik/AR-Drone-ArUco-Tracking/wiki/Useful-Information#opencv---open-source-computer-vision) in Ubuntu for C++
 The following steps have been tested for Ubuntu 16.04 LTS, but should work with other distros as well.
 ### Required Packages:
 * GCC 4.4.x or later (This is C++ Compiler)
@@ -52,7 +52,7 @@ Now you are ready to use OpenCV & OpenCV_Contrib libraries.
 * [Installing OpenCV 3.2.0 with Contrib modules in Ubuntu 16.04 LTS - Sebastian Montabone Blog](http://www.samontab.com/web/2017/06/installing-opencv-3-2-0-with-contrib-modules-in-ubuntu-16-04-lts/)
 
 # ROS (Robot Operating System)
-This project requires another software platform called [Robot Operating System (ROS)](https://github.com/HAN-AR/INTRALOG-ar_drone/wiki/Useful-Information#ros---robot-operating-system).
+This project requires another software platform called [Robot Operating System (ROS)](https://github.com/vinay-kowshik/AR-Drone-ArUco-Tracking/wiki/Useful-Information#ros---robot-operating-system).
 ROS is an open-source, meta-operating system for robots. ROS is a component-based infrastructure provided to control hardware of robots. It provides libraries and tools to help software developers create robot applications. For more information on ROS, visit [ROS Wiki](http://wiki.ros.org/ROS/Introduction).
 ## ROS Installation on Ubuntu 16.04 LTS
 Following steps are for installing ROS Distro version **ROS KINETIC** which is compatible only on **Ubuntu 15.10** & **Ubuntu 16.04**.
@@ -177,4 +177,4 @@ In order to access the Front & Bottom Camera stream, It required to first run `r
  * [Error No. 66 - Publisher failed to contact Master (AR Drone Autonomy GitHub Issues Page)](https://github.com/AutonomyLab/ardrone_autonomy/issues/66)
  * http://wiki.ros.org/cv_bridge/Tutorials/UsingCvBridgeToConvertBetweenROSImagesAndOpenCVImages
 
-Next Page: [Useful Information on ArUco Detection & Pose Estimation, About CV_Bridge & More about OpenCV, ROS and AR Drone 2.0](https://github.com/HAN-AR/INTRALOG-ar_drone/wiki/Useful-Information)
+Next Page: [Useful Information on ArUco Detection & Pose Estimation, About CV_Bridge & More about OpenCV, ROS and AR Drone 2.0](https://github.com/vinay-kowshik/AR-Drone-ArUco-Tracking/wiki/Useful-Information)
