@@ -1,13 +1,13 @@
 Welcome to the INTRALOG-AR_drone wiki!
 
-This repository contains code for ArUco marker detection for [AR Drone 2.0](https://github.com/HAN-AR/INTRALOG-ar_drone/wiki/Useful-Information#parrot-ar-drone-20---power-edition)
+This repository contains code for ArUco marker detection for [AR Drone 2.0](https://github.com/vinay-kowshik/AR-Drone-ArUco-Tracking/wiki/Useful-Information#parrot-ar-drone-20---power-edition)
 
 # Basic Introduction
 AR Drone is a quadcopter. The drone itself runs a proprietary firmware that can be controlled via WiFi using the Android app
 
 In this project, AR Drone 2.0 is being used for the testing and the instructions given below are with respect to the version 2.0 only.
 
-This Wiki steps takes you through the [Installation Procedure](https://github.com/HAN-AR/INTRALOG-ar_drone/wiki/Installation-Procedure) for relevant SDKs on Ubuntu 16.04 LTS
+This Wiki steps takes you through the [Installation Procedure](https://github.com/vinay-kowshik/AR-Drone-ArUco-Tracking/wiki/Installation-Procedure) for relevant SDKs on Ubuntu 16.04 LTS
 
 # Requirements
 Software Pre-requisites required for running the programs of this repository are listed below. For installation procedure, click here.
