@@ -24,7 +24,7 @@ In addition to the [Basic Functions of OpenCV](https://github.com/opencv/opencv/
 
 # ROS - Robot Operating System
 Robot Operating System (ROS) is robotics middleware (i.e., collection of software frameworks for robot software development). ROS is a component - based infrastructures provided to control lower part of robots (hardware).
-It is a distributed framework of processes that enables executables to be individually designed and loosely coupled at runtime. It provides number of libraries and tools to help software developers create robot applications & for more information on How to install these libraries on Ubuntu 16.04 LTS, Read [Wiki on ROS Installation](https://github.com/HAN-AR/INTRALOG-ar_drone/wiki/Installation-Procedure#ros-robot-operating-system). Two very important concepts which needs to be understood well before moving ahead are **_roscore_** & **_rosnode_**.
+It is a distributed framework of processes that enables executables to be individually designed and loosely coupled at runtime. It provides number of libraries and tools to help software developers create robot applications & for more information on How to install these libraries on Ubuntu 16.04 LTS, Read [Wiki on ROS Installation](https://github.com/vinay-kowshik/AR-Drone-ArUco-Tracking/wiki/Installation-Procedure#ros-robot-operating-system). Two very important concepts which needs to be understood well before moving ahead are **_roscore_** & **_rosnode_**.
 
 **_roscore_**: Also called [ROS Master](http://wiki.ros.org/Master), is a fundamental element which coordinates between different nodes connected to it by managing parallel execution and communication between them.
 
